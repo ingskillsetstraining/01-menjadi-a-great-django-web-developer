@@ -26,3 +26,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
         new file:   tugas/models.py
         new file:   tugas/tests.py
         new file:   tugas/views.py
+
+#### 4. Mendaftarkan Aplikasi tugas di settings.py
+
+        modified:   config/settings.py
+        modified:   jurnal.md
