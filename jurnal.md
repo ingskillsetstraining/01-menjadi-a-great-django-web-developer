@@ -144,7 +144,7 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 #### 26. Tambahkan satu tautan baru menuju panel admin
 
         modified:   jurnal.md
-        modified:   tugas/templates/tugas/navbar.htm
+        modified:   tugas/templates/tugas/navbar.html
 
 ## OPERASI CRUD
 
@@ -167,3 +167,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
         modified:   tugas/templates/tugas/index.html
         modified:   tugas/urls.py
         modified:   tugas/views.py
+
+#### 30. House keeping: Memperbarui isi file README.md
+
+        modified:   README.md
+        modified:   jurnal.md
