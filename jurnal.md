@@ -36,3 +36,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         new file:   tugas/migrations/0001_initial.py
         modified:   tugas/models.py
+
+#### 6. Mendaftarkan Model Tugas ke Panel Django Admin
+
+        modified:   jurnal.md
+        modified:   tugas/admin.py
