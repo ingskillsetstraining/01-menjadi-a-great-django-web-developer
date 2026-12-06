@@ -85,3 +85,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         modified:   tugas/views.py
+
+#### 15. Menulis Berkas Halaman Utama: tugas/templates/tugas/index.html
+
+        modified:   jurnal.md
+        modified:   tugas/templates/tugas/index.html
