@@ -115,3 +115,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         new file:   tugas/templates/tugas/navbar.html
+
+#### 21. Membuat Kerangka Induk: tugas/templates/tugas/base.html
+
+        modified:   jurnal.md
+        new file:   tugas/templates/tugas/base.html
