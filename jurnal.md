@@ -110,3 +110,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         modified:   tugas/templates/tugas/kontak.html
+
+#### 20. Membuat Komponen Navigasi Terpisah: tugas/templates/tugas/navbar.html 
+
+        modified:   jurnal.md
+        new file:   tugas/templates/tugas/navbar.html
