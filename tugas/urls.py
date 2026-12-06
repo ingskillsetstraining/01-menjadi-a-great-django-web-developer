@@ -1,0 +1,8 @@
+# Berkas: tugas/urls.py
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path("", views.daftar_tugas, name="daftar_tugas"),
+    path("tentang/", views.tentang_aplikasi, name="tentang_aplikasi"),
+]

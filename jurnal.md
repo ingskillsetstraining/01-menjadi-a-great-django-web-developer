@@ -46,3 +46,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         modified:   tugas/views.py
+
+#### 8. Membuat Berkas Rute Modular tugas/urls.py
+
+        modified:   jurnal.md
+        new file:   tugas/urls.py
