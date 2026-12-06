@@ -56,3 +56,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   config/urls.py
         modified:   jurnal.md
+
+#### 10. Menambahkan links pada views
+
+        modified:   tugas/urls.py
+        modified:   tugas/views.py
