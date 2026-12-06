@@ -61,3 +61,9 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   tugas/urls.py
         modified:   tugas/views.py
+
+#### 11. Membuat views dan urls untuk bantuan dan kontak
+
+        modified:   jurnal.md
+        modified:   tugas/urls.py
+        modified:   tugas/views.py
