@@ -6,3 +6,12 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   .gitignore
         new file:   jurnal.md
+
+#### 2. Menginisiasi proyek
+
+        new file:   config/__init__.py
+        new file:   config/asgi.py
+        new file:   config/settings.py
+        new file:   config/urls.py
+        new file:   config/wsgi.py
+        new file:   manage.py
