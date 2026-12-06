@@ -154,3 +154,10 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
         modified:   tugas/templates/tugas/base.html
         modified:   tugas/templates/tugas/index.html
         modified:   tugas/views.py
+
+#### 28. Operasi CRUD: Update tugas
+
+        modified:   jurnal.md
+        modified:   tugas/templates/tugas/index.html
+        modified:   tugas/urls.py
+        modified:   tugas/views.py

@@ -26,6 +26,13 @@ def daftar_tugas(request):
     }
     return render(request, "tugas/index.html", context)
 
+def ubah_status_tugas(request, tugas_id):
+    """Membalikkan status selesai/belum selesai pada satu tugas (UPDATE)."""
+    tugas = get_object_or_404(Tugas, id=tugas_id)
+    tugas.selesai = not tugas.selesai
+    tugas.save()
+    return redirect("daftar_tugas")
+
 def tentang_aplikasi(request):
     context = {"judul_halaman": "Tentang Aplikasi"}
     return render(request, "tugas/tentang.html", context)

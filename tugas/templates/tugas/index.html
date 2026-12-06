@@ -7,7 +7,7 @@
 {% block content %}
     <h1>{{ judul_halaman }}</h1>
 
-    <!-- Formulir Tambah Tugas Baru (TAHAP 1: CREATE) -->
+    <!-- Formulir Tambah Tugas Baru (CREATE) -->
     <div class="kotak-konten">
         <h3>+ Tambah Catatan Tugas Baru</h3>
         <form method="POST">
@@ -22,13 +22,17 @@
         </form>
     </div>
 
-    <!-- Daftar Tugas -->
+    <!-- Daftar Tugas (READ & TAHAP 2: UPDATE) -->
     {% for tugas in semua_tugas %}
         <div class="kartu-tugas">
             <h3 class="{% if tugas.selesai %}selesai{% endif %}">{{ tugas.judul }}</h3>
             {% if tugas.deskripsi %}
                 <p>{{ tugas.deskripsi }}</p>
             {% endif %}
+
+            <a href="{% url 'ubah_status_tugas' tugas.id %}" class="btn {% if tugas.selesai %}btn-batal{% else %}btn-status{% endif %}">
+                {% if tugas.selesai %}Batal Selesai{% else %}Tandai Selesai{% endif %}
+            </a>
         </div>
     {% empty %}
         <p>Belum ada tugas tercatat. Mulai tambahkan tugas pertama Anda di atas!</p>
