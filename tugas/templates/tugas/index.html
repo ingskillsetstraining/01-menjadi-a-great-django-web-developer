@@ -22,7 +22,7 @@
         </form>
     </div>
 
-    <!-- Daftar Tugas (READ & TAHAP 2: UPDATE) -->
+    <!-- Daftar Tugas (READ, UPDATE, & TAHAP 3: DELETE) -->
     {% for tugas in semua_tugas %}
         <div class="kartu-tugas">
             <h3 class="{% if tugas.selesai %}selesai{% endif %}">{{ tugas.judul }}</h3>
@@ -33,6 +33,7 @@
             <a href="{% url 'ubah_status_tugas' tugas.id %}" class="btn {% if tugas.selesai %}btn-batal{% else %}btn-status{% endif %}">
                 {% if tugas.selesai %}Batal Selesai{% else %}Tandai Selesai{% endif %}
             </a>
+            <a href="{% url 'hapus_tugas' tugas.id %}" class="btn btn-hapus">Hapus</a>
         </div>
     {% empty %}
         <p>Belum ada tugas tercatat. Mulai tambahkan tugas pertama Anda di atas!</p>

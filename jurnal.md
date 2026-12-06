@@ -161,3 +161,9 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
         modified:   tugas/templates/tugas/index.html
         modified:   tugas/urls.py
         modified:   tugas/views.py
+
+#### 29. Operasi CRUD: Delete tugas
+
+        modified:   tugas/templates/tugas/index.html
+        modified:   tugas/urls.py
+        modified:   tugas/views.py

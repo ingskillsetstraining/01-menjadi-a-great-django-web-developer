@@ -33,6 +33,12 @@ def ubah_status_tugas(request, tugas_id):
     tugas.save()
     return redirect("daftar_tugas")
 
+def hapus_tugas(request, tugas_id):
+    """Menghapus satu tugas dari database (DELETE)."""
+    tugas = get_object_or_404(Tugas, id=tugas_id)
+    tugas.delete()
+    return redirect("daftar_tugas")
+
 def tentang_aplikasi(request):
     context = {"judul_halaman": "Tentang Aplikasi"}
     return render(request, "tugas/tentang.html", context)
