@@ -31,3 +31,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   config/settings.py
         modified:   jurnal.md
+
+#### 5. Membuat model 'tugas' dan menjalankan migrasi
+
+        new file:   tugas/migrations/0001_initial.py
+        modified:   tugas/models.py
