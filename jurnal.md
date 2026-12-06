@@ -80,3 +80,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
         new file:   tugas/templates/tugas/kontak.html
         new file:   tugas/templates/tugas/statistik.html
         new file:   tugas/templates/tugas/tentang.html
+
+#### 14. Memperbarui tugas/views.py dan tugas/urls.py
+
+        modified:   jurnal.md
+        modified:   tugas/views.py
