@@ -140,3 +140,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         modified:   tugas/templates/tugas/kontak.html
+
+#### 26. Tambahkan satu tautan baru menuju panel admin
+
+        modified:   jurnal.md
+        modified:   tugas/templates/tugas/navbar.htm
