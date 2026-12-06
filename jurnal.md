@@ -72,3 +72,11 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         modified:   tugas/views.py
+
+#### 13. Menyiapkan Struktur Folder tugas/templates/tugas/ dengan membuat 4 file baru
+
+        new file:   tugas/templates/tugas/bantuan.html
+        new file:   tugas/templates/tugas/index.html
+        new file:   tugas/templates/tugas/kontak.html
+        new file:   tugas/templates/tugas/statistik.html
+        new file:   tugas/templates/tugas/tentang.html
