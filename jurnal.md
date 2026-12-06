@@ -67,3 +67,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
         modified:   jurnal.md
         modified:   tugas/urls.py
         modified:   tugas/views.py
+
+#### 12. Merapikan Kode Panjang & Menerapkan Prinsip DRY
+
+        modified:   jurnal.md
+        modified:   tugas/views.py
