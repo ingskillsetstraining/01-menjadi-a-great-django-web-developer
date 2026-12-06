@@ -135,3 +135,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         modified:   tugas/templates/tugas/bantuan.html
+
+#### 25. Pembaruan tugas/templates/tugas/kontak.html
+
+        modified:   jurnal.md
+        modified:   tugas/templates/tugas/kontak.html
