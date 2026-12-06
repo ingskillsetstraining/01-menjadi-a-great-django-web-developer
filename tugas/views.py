@@ -2,7 +2,23 @@
 from django.shortcuts import render
 from .models import Tugas
 
+
+# Berkas: tugas/views.py (Tahap 2: Menambahkan fitur UPDATE)
+from django.shortcuts import render, redirect, get_object_or_404
+from .models import Tugas
+
 def daftar_tugas(request):
+    if request.method == "POST":
+        judul_input = request.POST.get("judul", "").strip()
+        deskripsi_input = request.POST.get("deskripsi", "").strip()
+
+        if judul_input != "":
+            Tugas.objects.create(
+                judul=judul_input,
+                deskripsi=deskripsi_input
+            )
+        return redirect("daftar_tugas")
+
     semua_tugas = Tugas.objects.all().order_by("-dibuat_pada")
     context = {
         "judul_halaman": "Beranda - Catatan Tugas Harian",

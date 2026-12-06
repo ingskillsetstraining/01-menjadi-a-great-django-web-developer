@@ -7,6 +7,22 @@
 {% block content %}
     <h1>{{ judul_halaman }}</h1>
 
+    <!-- Formulir Tambah Tugas Baru (TAHAP 1: CREATE) -->
+    <div class="kotak-konten">
+        <h3>+ Tambah Catatan Tugas Baru</h3>
+        <form method="POST">
+            {% csrf_token %}
+            <label>Judul Tugas:</label>
+            <input type="text" name="judul" placeholder="Contoh: Belajar Django Dasar" required>
+
+            <label>Deskripsi Singkat (Opsional):</label>
+            <textarea name="deskripsi" rows="2" placeholder="Catatan tambahan..."></textarea>
+
+            <button type="submit" class="btn btn-tambah">Simpan Tugas</button>
+        </form>
+    </div>
+
+    <!-- Daftar Tugas -->
     {% for tugas in semua_tugas %}
         <div class="kartu-tugas">
             <h3 class="{% if tugas.selesai %}selesai{% endif %}">{{ tugas.judul }}</h3>
@@ -15,6 +31,6 @@
             {% endif %}
         </div>
     {% empty %}
-        <p>Belum ada tugas tersimpan. Tambahkan melalui Django Admin!</p>
+        <p>Belum ada tugas tercatat. Mulai tambahkan tugas pertama Anda di atas!</p>
     {% endfor %}
 {% endblock %}
