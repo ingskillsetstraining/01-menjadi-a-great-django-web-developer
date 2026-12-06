@@ -51,3 +51,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         new file:   tugas/urls.py
+
+#### 9. Menghubungkan tugas/urls.py ke Pusat Proyek (config/urls.py)
+
+        modified:   config/urls.py
+        modified:   jurnal.md
