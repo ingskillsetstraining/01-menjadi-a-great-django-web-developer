@@ -41,3 +41,8 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
 
         modified:   jurnal.md
         modified:   tugas/admin.py
+
+#### 7. Membuat view: daftar_tugas dan tentang_aplikasi
+
+        modified:   jurnal.md
+        modified:   tugas/views.py
