@@ -15,3 +15,14 @@ Mempraktikan teori buku "Pelajari Python Secukupnya untuk Django"
         new file:   config/urls.py
         new file:   config/wsgi.py
         new file:   manage.py
+
+#### 3. Membuat aplikasi 'tugas'
+
+        modified:   jurnal.md
+        new file:   tugas/__init__.py
+        new file:   tugas/admin.py
+        new file:   tugas/apps.py
+        new file:   tugas/migrations/__init__.py
+        new file:   tugas/models.py
+        new file:   tugas/tests.py
+        new file:   tugas/views.py
